@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I’m Enis Akıncı
 
-<!--
-**enisakinci12-crypto/enisakinci12-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study Computer Engineering at Middle East Technical University, Northern Cyprus Campus. I’m interested in how software handles everyday decisions, from who can publish a change to how a database tracks it.
 
-Here are some ideas to get you started:
+## One A Day Gym · Niyel Tech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I worked on an app and website for gyms. I built separate dashboards for gym owners and administrators using **Laravel, Blade and Tailwind CSS**.
+
+- **Gym owners** can update opening hours, facilities and day pass prices.
+- **Administrators** can review new listings and edits before they go live. I used **MySQL** to track approval status and keep pending listings inactive.
+
+## Other experience
+
+During my IT internship at **BIEM Pharmaceuticals**, I helped the team migrate its existing cloud storage system to new infrastructure.
+
+## Tools I use
+
+| Area | Technologies |
+| --- | --- |
+| Programming | C, Python, PHP, SQL |
+| Web development | Laravel, Blade, Tailwind CSS, Vite |
+| Data and systems | MySQL, Unix |
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/enis-ak%C4%B1nc%C4%B1-634474212)
